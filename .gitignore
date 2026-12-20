@@ -1,0 +1,39 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+build/
+dist/
+exports/
+.pytest_cache/
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Thong tin bao mat
+.env
+.env.*
+!.env.example
+/account.txt
+*.log
+
+# File dong goi
+build/
+dist/
+release_output/
+*.exe
+*.zip
+*.7z
+
+# Ban sao luu va cac goi cap nhat cu
+/backup_*/
+/*_update/
+/password_ui_files/
+/install_*.py
+
+# IDE
+.vscode/
+.idea/
+

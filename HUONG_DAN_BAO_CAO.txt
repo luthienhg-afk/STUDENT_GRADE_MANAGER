@@ -1,0 +1,23 @@
+STUDENT GRADE MANAGER - THONG KE VA BAO CAO
+
+1. Dong ung dung dang chay.
+2. Giai nen goi nay vao thu muc goc STUDENT_GRADE_MANAGER.
+3. Trong PowerShell tai thu muc goc, kich hoat .venv neu chua kich hoat.
+4. Chay:
+   python install_reports.py
+   python -m unittest discover -s tests -p test_reports.py -v
+   python main.py
+5. Dang nhap, chon "Thong ke & bao cao". Kiem tra loc hoc ky,
+   mon hoc, lop hoc phan, tim kiem SV, bieu do va bang diem.
+6. Thu xuat Excel (.xlsx) va PDF (.pdf). Chon vi tri luu tep.
+
+Admin xem tat ca. Giang vien chi xem lop hoc phan duoc phan cong.
+Moi dong la mot luot dang ky hoc phan; sinh vien rieng biet dem theo student_id.
+Diem TB va ty le dat tinh tren cac luot co total_score (bao gom diem 0).
+Diem chu va dat/khong dat dung quy tac cua chuc nang nhap diem.
+Xuat bao cao doc lai du lieu MySQL theo bo loc dang xem.
+PDF can font Arial, Segoe UI hoac DejaVu Sans; ten giang vien va ghi chu nam trong XLSX.
+
+Trinh cai dat sao luu tep se thay doi vao backup_reports_*.
+Khong tao lai database, khong xoa diem, khong sua schema.
+Unit test su dung database mock va tao tep mau trong thu muc tam.

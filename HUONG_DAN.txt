@@ -1,0 +1,42 @@
+STUDENT GRADE MANAGER - BO CAP NHAT BAO MAT TAI KHOAN
+
+1. Dong ung dung neu dang chay.
+2. Giai nen TAT CA cac file va thu muc trong ZIP vao:
+   C:\Users\ludan\STUDENT_GRADE_MANAGER
+   File install_password_ui.py phai nam cung cap voi main.py.
+3. Trong PowerShell (moi truong .venv), chay:
+   python install_password_ui.py
+4. Neu hien CAP NHAT BAO MAT TAI KHOAN THANH CONG, chay:
+   python main.py
+
+Tinh nang:
+- Login: nut Quen mat khau? hien huong dan khoi phuc.
+- Admin va Giang vien: Bao mat tai khoan > Doi mat khau.
+  Can mat khau hien tai, mat khau moi va xac nhan; doi xong dang nhap lai.
+- Admin: Bao mat tai khoan > Dat lai mat khau giang vien.
+  Chon tai khoan giang vien dang hoat dong, xac nhan mat khau Admin,
+  nhap va xac nhan mat khau moi.
+- Giang vien khong the dat lai mat khau cua tai khoan khac.
+- Neu quen mat khau Admin, nguoi quan ly may cai dat dung reset_password.py
+  da tao truoc do. Khong co email/OTP nen khong tu cap quyen reset o Login.
+- Khong thay doi CSDL, file .env, du lieu sinh vien hay thu vien.
+
+Bo cap nhat tu sao luu cac file truoc khi viet vao thu muc
+backup_password_ui_<timestamp>. Neu muon khoi phuc, dong ung dung,
+sao chep lai views/dashboard_view.py va views/login_view.py tu backup
+(va cac file service/view neu co ban cu).
+Neu script bao loi, gui thong bao Terminal; khong can sua tay.
+
+Kiem thu:
+1. Doi mat khau Admin dung: dang xuat, dang nhap bang mat khau moi.
+2. Mat khau hien tai sai: tu choi.
+3. Mat khau moi qua ngan hoac xac nhan khong khop: tu choi.
+4. Admin dat lai mat khau lecturer: thanh cong.
+5. Lecturer dang nhap bang mat khau moi; khong co tab reset nguoi khac.
+6. Kiem tra 3 menu quan ly cu van hoat dong.
+
+Ghi chu: Da kiem tra cu phap, trinh cap nhat tren Dashboard goi CRUD_02 va
+giao dien Login mau, kiem thu nghiep vu bang MySQL/bcrypt gia lap.
+Chua chay giao dien Windows/MySQL that. Cap nhat khong thu hoi phien
+dang nhap giang vien dang mo tren may khac; pham vi nay la ung dung desktop
+do an hien tai, khong phai he thong xac thuc da duoc danh gia cho san xuat.
